@@ -61,7 +61,7 @@ Connect your 3.3V serial adapter to pins 1,4, and 5.Connecting RXD of the adapte
 
 You will need to create a secrets file. Save a copy of secrets-sample.yaml as secrets.yaml, then modify that file with the passwords you want to use.
 
-Select the .yaml file which you want to use. There are 2 of them: 8-zone-sensor.yaml, and 16-zone-sensor.yaml.
+Select the .yaml file which you want to use. There are 2 of them: 8-zone-sensor.yaml, and 16-zone-sensor.yaml. 16-zone-sensor.yaml is used when you have purchased and installed the internal 8 zone expander on the main sensor panel. If you don't have an expander board, use 8-zone-sensor.yaml.
 
 There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 16.5VAC transformer
 to the 8 pin power connector (leftmost 2 terminals) , and the serial cable to J701 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the BOOT switch depressed, release the EN switch. One second after
@@ -71,12 +71,10 @@ The board is now ready to accept firmware upload via the serial cable.
 
 
 ```
-esphome run esp32-sprinkler.yaml
-
+esphome run 8-zone-sensor.yaml
 -or-
 
-esphome run esp32-sprinkler-without-improv.yaml
-
+esphome run 16-zone-sensor.yaml
 ```
 
 You should then see something like:
@@ -89,19 +87,16 @@ You should then see something like:
 INFO Successfully compiled program.
 Found multiple options, please choose one:
   [1] /dev/ttyUSB0 (FT232R USB UART - FT232R USB UART)
-  [2] Over The Air (esp32-sprinkler.local)
+  [2] Over The Air (8-zone-sensor.local)
 
 ```
 
 When prompted for upload options, choose option 1.
 
-Once the firmware completes loading. Press the EN button to reboot. The display should now show status.
+Once the firmware completes loading. Press the EN button to reboot.
 
-If you wait 30 seconds after boot then press and hold B3, then the IP address of the controller will be displayed on the second line of the display as long as B3 remains pressed.
-
-Using the IP address you can view the status of the sprinkler controller by using a web browser.
 
 Once your firmware is loaded and running correctly, you can also do Over-The-Air Firmware updates from this point forward.
 
-At this point, check Home Assistant to see if the Sprinkler controller shows up as a new device.
+At this point, check Home Assistant to see if the Sensor Panel shows up as a new device.
 
