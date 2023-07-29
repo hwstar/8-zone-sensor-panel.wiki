@@ -1,17 +1,5 @@
 ## Firmware
 
-Below is the pinout of the serial connector J701.
-
-| PIN | Signal                  |
-| --- | ----------------------- |
-| 1   | Ground                  |
-| 2   | No connection           |
-| 3   | No Connection           |
-| 4   | RXD referenced to ESP32 |
-| 5   | TXD referenced to ESP32 |
-| 6   | No Connection           |
-
-Connect your 3.3V serial adapter to pins 1,4, and 5.Connecting RXD of the adapter to pin 5, TXD of the adapter to pin 4, and ground to pin 1.
 
 ### Customization
 
@@ -54,6 +42,20 @@ ESPHome on a personal computer is recommended.
 
 https://esphome.io/guides/installing_esphome.html contains detailed instructions on how to install
 ESPHome on your PC.
+
+Below is the pinout of the serial connector J701.
+
+| PIN | Signal                  |
+| --- | ----------------------- |
+| 1   | Ground                  |
+| 2   | No connection           |
+| 3   | No Connection           |
+| 4   | RXD referenced to ESP32 |
+| 5   | TXD referenced to ESP32 |
+| 6   | No Connection           |
+
+Connect your 3.3V serial adapter to pins 1,4, and 5.Connecting RXD of the adapter to pin 5, TXD of the adapter to pin 4, and ground to pin 1.
+
 
 #### Compiling and Uploading the Firmware ####
 
