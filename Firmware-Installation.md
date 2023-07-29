@@ -93,7 +93,7 @@ Found multiple options, please choose one:
 
 When prompted for upload options, choose option 1.
 
-Once the firmware completes loading. Press the EN button to reboot.
+Once the firmware completes loading, press the EN button to reboot.
 
 
 Once your firmware is loaded and running correctly, you can also do Over-The-Air Firmware updates from this point forward.
