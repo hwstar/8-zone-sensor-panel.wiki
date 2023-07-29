@@ -19,7 +19,7 @@ Clone this repository to get the source code for the sensor panel.
 
 The firmware consists of ESPHome platform compiled with a user-customizable YAML file and an external component.
 
-> Once compiled the firmware is installed via a 3.3V serial cable. J201 on the board is a male header which is compatible with FTDI serial cables such as FTDI part number TTL-232R-3V3. 
+> Once compiled the firmware is installed via a 3.3V serial cable. J701 on the board is a male header which is compatible with FTDI serial cables such as FTDI part number TTL-232R-3V3. 
 
 
 ### ESPHOME yaml file
