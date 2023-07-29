@@ -65,7 +65,7 @@ Select the .yaml file which you want to use. There are 2 of them: 8-zone-sensor.
 
 There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 16.5VAC transformer
 to the 8 pin power connector (leftmost 2 terminals) , and the serial cable to J701 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the BOOT switch depressed, release the EN switch. One second after
-the red LED lights, release the EN switch.The heartbeat LED should be solidly lit (not flashing) if this is done correctly.
+the heartbeat LED lights, release the EN switch.The heartbeat LED should be solidly lit (not flashing) if this is done correctly.
 
 The board is now ready to accept firmware upload via the serial cable.
 
