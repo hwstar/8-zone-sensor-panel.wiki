@@ -39,7 +39,7 @@ the max currents for each of the outputs:
 
 ## Transformer
 
-The sensor panel requires a 16.5VAC 40VA transformer. If you are replacing your existing alarm panel with a sensor panel. Check to see if the transformer used on the existing panel is rated for 16.5VAC and 40VA. If it is, you can use it with the sensor panel. If you need a transformer, one which meets the requirements can be found [here](https://www.amazon.com/Transformer-transformer-Compatible-Including-Honeywell/dp/B088PN111N/ref=sr_1_5?crid=2R314VMJ1ZZK3&keywords=16.5+VAC+40VA+transformer&qid=1690573936&sprefix=16.5+vac+40va+transformer%2Caps%2C142&sr=8-5)
+The sensor panel requires a 16.5VAC 40VA transformer. If you are replacing your existing alarm panel with a sensor panel. Check to see if the transformer used on the existing panel is rated for 16.5VAC and 40VA. If it is, you can use it with the sensor panel. If you need a transformer, one which meets the requirements for installations in the USA and Canada can be found [here](https://www.amazon.com/Transformer-transformer-Compatible-Including-Honeywell/dp/B088PN111N/ref=sr_1_5?crid=2R314VMJ1ZZK3&keywords=16.5+VAC+40VA+transformer&qid=1690573936&sprefix=16.5+vac+40va+transformer%2Caps%2C142&sr=8-5). For installations in 220-240V countries, the recommended transformer is DSC part number DSC 220-16.5V. 
 
 ## Backup Battery
 
