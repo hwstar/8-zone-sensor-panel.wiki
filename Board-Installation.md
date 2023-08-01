@@ -8,6 +8,8 @@ Guidelines:
 
 4. Although suboptimal, you can install the 2K ohm end of line resistors at the panel, but this means the loop is vulnerable to being shunted out (placing short across the loop) by an intruder. Additionally, in this scenario, only normally closed sensors can be used.
 
+5. Each zone shares a ground with the adjacent zone. So for example, Zones 1 and 2 would have one wire of thier pairs tied together and connected to the closest ground terminal. 
+
 
 Below is the wiring diagram for the board.
 
