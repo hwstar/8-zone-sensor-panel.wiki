@@ -1,6 +1,6 @@
 Guidelines:
 
-1. Choose a secure location which is environmentally controlled and protected from the elements.  Avoid locations which can get over 40&degC or 104F or under 0C or 32F.
+1. Choose a secure location which is environmentally controlled and protected from the elements.  Avoid locations which can get over 40&deg;C or 104F or under 0C or 32F.
 
 2. Mount the board in a metal enclosure such as an Alarm Panel "Can" or Structured Wiring Enclosure. Lead Acid Batteries can vent flammable hydrogen gas in some instances. The enclosure must not be airtight for this reason.
 
