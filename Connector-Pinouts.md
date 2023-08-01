@@ -20,3 +20,23 @@ The 12 pin power connector has the following pinout:
 | 10  | Siren Ground                    |
 | 11  | Battery Positive                |
 | 12  | Battery Ground                  |
+
+### Zone connector for zones 1-8 J103
+
+The 12 pin zone connector for zones 1-8  has the following pinout:
+
+| Pin | Description                     |
+|-----|---------------------------------|
+| 1   | Zone 1                          |
+| 2   | Ground                          |
+| 3   | Zone 2                          |
+| 4   | Zone 3                          |
+| 5   | Ground                          |
+| 6   | Zone 4                          |
+| 7   | Zone 5                          |
+| 8   | Ground                          |
+| 9   | Zone 6                          |
+| 10  | Zone 7                          |
+| 11  | Ground                          |
+| 12  | Zone 8                          |
+
