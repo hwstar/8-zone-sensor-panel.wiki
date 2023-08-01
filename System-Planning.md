@@ -23,6 +23,7 @@ When the system is in the alarm state, Equation 1 changes as follows:
 Where:
 
 d is the current draw of all the active sensors and zone expanders in your system.
+
 s is the current draw of all the sirens connected to the sensor panel.
 
 In some applications, the current could be negative which is why a battery
