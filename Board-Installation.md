@@ -6,7 +6,7 @@ Guidelines:
 
 3. Only use a 16.5VAC/40VA transformer with the sensor panel. Using a 24VAC transformer will damage the board.
 
-4. Although suboptimal, you can install the 2K ohm end of line resistors at the panel, but this means the loop is vulnerable to being shunted (placing short across the loop) out by an intruder. Additionally, in this scenario, only normally closed sensors can be used.
+4. Although suboptimal, you can install the 2K ohm end of line resistors at the panel, but this means the loop is vulnerable to being shunted out (placing short across the loop) by an intruder. Additionally, in this scenario, only normally closed sensors can be used.
 
 
 Below is the wiring diagram for the board.
