@@ -4,11 +4,11 @@ The sensor panel must be mounted in a ventilated metal enclosure. This is import
 
 ## Internal Power Supply
 
-The sensor panel contains a current limited switching power supply capable of supplying 1.8A at 13.8 volts. This power supply provides power to the sensor panel and also charges the battery. Since it is limited to 1.8A you must consider the total system current draw in two instances. 1. When the system is not in the alarm state, and 2. When the system is in the alarm state. 
+The sensor panel contains a current limited switching power supply capable of supplying 1.6A at 13.8 volts. This power supply provides power to the sensor panel and also charges the battery. Since it is limited to 1.6A you must consider the total system current draw in two instances. 1. When the system is not in the alarm state, and 2. When the system is in the alarm state. 
 
 When the system isn't in the alarm state, the primary current draw will be the sensor board (<200mA) and all of the active sensors and zone expanders in your system. Active sensors are things like PIR's and glass break detectors. In this state, the total available current in amps to charge the battery will be:
 
-1). 1.8 -(0.2 + d). 
+1). 1.6 -(0.2 + d). 
 
 Where:
 
@@ -18,7 +18,7 @@ When the system is in the alarm state, the total current draw may likely exceed 
 
 When the system is in the alarm state, Equation 1 changes as follows:
 
-2). 1.8-(0.2 + d + s)
+2). 1.6-(0.2 + d + s)
 
 Where:
 
