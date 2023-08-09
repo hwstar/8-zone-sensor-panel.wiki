@@ -84,9 +84,7 @@ You will need to create a secrets file. Save a copy of secrets-sample.yaml as se
 
 Select the .yaml file which you want to use. There are 2 of them: 8-zone-sensor.yaml, and 16-zone-sensor.yaml. 16-zone-sensor.yaml is used when you have purchased and installed the internal 8 zone expander on the main sensor panel. If you don't have an expander board, use 8-zone-sensor.yaml.
 
-There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 16.5VAC transformer
-to the 8 pin power connector (leftmost 2 terminals) , and the serial cable to J701 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the BOOT switch depressed, release the EN switch. One second after
-the heartbeat LED lights, release the EN switch.The heartbeat LED should be solidly lit (not flashing) if this is done correctly.
+There are 2 tact switches on the board at the top left. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 16.5VAC transformer to the 8 pin power connector (leftmost 2 terminals) , and the serial cable to J701 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the BOOT switch depressed, release the EN switch. One second after the heartbeat LED lights, release the EN switch.The heartbeat LED should be solidly lit (not flashing) if this is done correctly.
 
 The board is now ready to accept firmware upload via the serial cable.
 
