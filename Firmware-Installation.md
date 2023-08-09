@@ -61,8 +61,6 @@ Due to the limited number of GPIO pins on the WT32-ESP01 module, several strappi
 Due to the use of these strapping pins, ESPhome will generate warnings during the compile process. The sensor panel hardware has been designed to ensure these strapping pins are in the correct state at reset and power on. The following ESPhome compile warnings can be safely ignored:
 
 ```
-WARNING GPIO0 is a Strapping PIN and should be avoided.
-Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
 See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
 WARNING GPIO2 is a Strapping PIN and should be avoided.
 Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
