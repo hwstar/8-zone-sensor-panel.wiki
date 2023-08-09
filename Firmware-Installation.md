@@ -56,6 +56,29 @@ Below is the pinout of the serial connector J701.
 
 Connect your 3.3V serial adapter to pins 1,4, and 5.Connecting RXD of the adapter to pin 5, TXD of the adapter to pin 4, and ground to pin 1.
 
+#### Strapping Pins ####
+Due to the limited number of GPIO pins on the WT32-ESP01 module, several strapping pins were utilized in order to provide a full feature set.
+Due to the use of these strapping pins, ESPhome will generate warnings during the compile process. The sensor panel hardware has been designed to ensure these strapping pins are in the correct state at reset and power on. The following ESPhome compile warnings can be safely ignored:
+
+```
+WARNING GPIO0 is a Strapping PIN and should be avoided.
+Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
+See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
+WARNING GPIO2 is a Strapping PIN and should be avoided.
+Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
+See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
+WARNING GPIO15 is a Strapping PIN and should be avoided.
+Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
+See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
+WARNING GPIO12 is a Strapping PIN and should be avoided.
+Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
+See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
+WARNING GPIO4 is a Strapping PIN and should be avoided.
+Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
+See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
+
+```
+
 
 #### Compiling and Uploading the Firmware ####
 
