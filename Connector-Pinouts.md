@@ -40,3 +40,21 @@ The 12 pin zone connector for zones 1-8  has the following pinout:
 | 11  | Ground                          |
 | 12  | Zone 8                          |
 
+The 12 pin zone connector for zones 9-16  has the following pinout:
+
+| Pin | Description                     |
+|-----|---------------------------------|
+| 1   | Zone 9                          |
+| 2   | Ground                          |
+| 3   | Zone 10                         |
+| 4   | Zone 11                         |
+| 5   | Ground                          |
+| 6   | Zone 12                         |
+| 7   | Zone 13                         |
+| 8   | Ground                          |
+| 9   | Zone 14                         |
+| 10  | Zone 15                         |
+| 11  | Ground                          |
+| 12  | Zone 16                         |
+
+
