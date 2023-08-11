@@ -77,10 +77,11 @@ See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strappin
 
 ```
 
-
-#### Compiling and Uploading the Firmware ####
+#### Secrets File ####
 
 You will need to create a secrets file. Save a copy of secrets-sample.yaml as secrets.yaml, then modify that file with the passwords you want to use.
+
+#### Compiling and Uploading the Firmware ####
 
 Select the .yaml file which you want to use. There are 2 of them: 8-zone-sensor.yaml, and 16-zone-sensor.yaml. 16-zone-sensor.yaml is used when you have purchased and installed the internal 8 zone expander on the main sensor panel. If you don't have an expander board, use 8-zone-sensor.yaml.
 
