@@ -1,0 +1,1 @@
+Here is a list of all I2C addresses used on the Sensor Panel
