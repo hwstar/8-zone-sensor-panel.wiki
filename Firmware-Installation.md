@@ -16,11 +16,6 @@ Two example YAML files are provided to aid in the implementation of the sensor. 
 
 These files can be used as the basis for your customized yaml file. 
 
-### External Component
-
-There is one external component located in the /external_components directory. This external component controls the PCA9554 I2C expanders. No modification of this external component should be necessary, but it must be present when the firmware is compiled, or there will be compile errors. In the future, when this version of the PCA9554 is merged into ESPHome, this external component requirement will be removed.
-
-
 ## Firmware Installation ##
 
 ### Required Hardware ###
